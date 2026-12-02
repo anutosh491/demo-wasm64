@@ -9,7 +9,7 @@ A [JupyterLite](https://jupyterlite.readthedocs.io/) site that runs **xeus** ker
 It ships a multi-language notebook stack that runs entirely in the browser on wasm64, with no backend kernel server required.
 
 <p align="center">
-  <a href="https://isabelparedes.github.io/demo-wasm64/">
+  <a href="https://emscripten-forge.github.io/demo-wasm64/">
     <img alt="jupyterlite-badge" src="https://jupyterlite.rtfd.io/en/latest/_static/badge.svg">
   </a>
 </p>
@@ -19,12 +19,13 @@ It ships a multi-language notebook stack that runs entirely in the browser on wa
 
 | Kernel | Notebook |
 | --- | --- |
-| Xeus-LFortran | [`lfortran.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=lfortran.ipynb) |
-| Xeus-Nelson | [`nelson.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=nelson.ipynb) |
-| Xeus-OCaml | [`ocaml.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=ocaml.ipynb) |
-| Xeus-Octave | [`octave.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=octave.ipynb) |
-| Xeus-Python | [`python.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=python.ipynb) |
-| Xeus-R | [`r.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=r.ipynb) |
+| Xeus-LFortran | [`lfortran.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=lfortran.ipynb) |
+| Xeus-Lua | [`lua.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=lua.ipynb) |
+| Xeus-Nelson | [`nelson.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=nelson.ipynb) |
+| Xeus-OCaml | [`ocaml.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=ocaml.ipynb) |
+| Xeus-Octave | [`octave.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=octave.ipynb) |
+| Xeus-Python | [`python.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=python.ipynb) |
+| Xeus-R | [`r.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=r.ipynb) |
 
 The runtime environment is defined in [`environment.yml`](environment.yml).
 
