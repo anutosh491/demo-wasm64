@@ -18,6 +18,8 @@ dependencies:
   - octave-image
   # LFORTRAN
   - xeus-lfortran
+  # LUA
+  - xeus-lua
   # NELSON
   - xeus-nelson
   # OCAML
